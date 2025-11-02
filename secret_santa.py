@@ -14,8 +14,9 @@ EMAILS = _private.EMAILS
 EMAIL_TEXT = (
 	"Hola {}! \n\n"
 	"Te toco {} para el Secret Santa de la fam Mora!\n\n"
+	"It's beginning to feel a lot like christmas... >:-)"
 	"\n\n---\n"
-	">:-)"
+	"Atte: Santa and the Elves"
 )
 
 def ss_raffle(names: List[str] = NAMES):
@@ -74,6 +75,13 @@ def run(
 		send_email(sender, email, app_password, text)
 
 if __name__ == "__main__":
+	assert all(
+		np.array(list(emails.keys())) == np.array(names)
+	), "Names list doesn't match the names associated to emails"
 	run()
+	# import json
+	# for _ in range(10):
+	# 	print(json.dumps(ss_raffle()))
+	# 	print(" ")
 
 

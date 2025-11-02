@@ -76,7 +76,7 @@ def run(
 
 if __name__ == "__main__":
 	assert all(
-		np.array(list(emails.keys())) == np.array(names)
+		np.array(list(EMAILS.keys())) == np.array(NAMES)
 	), "Names list doesn't match the names associated to emails"
 	run()
 	# import json

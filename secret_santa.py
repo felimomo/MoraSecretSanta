@@ -13,10 +13,10 @@ EMAILS = _private.EMAILS
 
 EMAIL_TEXT = (
 	"Hola {}! \n\n"
-	"Te toco {} para el Secret Santa de la fam Mora!\n\n"
+	"Te toco {} para el Secret Santa de la fam Montealegre!\n\n"
 	"It's beginning to feel a lot like christmas... >:-)"
 	"\n\n---\n"
-	"Atte: Santa and the Elves"
+	"Atte: ILEMAUZAR. 93. HAIL THE FALLEN ANGELS"
 )
 
 def ss_raffle(names: List[str] = NAMES):
@@ -50,7 +50,7 @@ def send_email(sender, email_address, app_password, text):
 	message = MIMEMultipart()
 	message["From"] = sender
 	message["To"] = email_address
-	message["Subject"] = "Mora Secret Santa!"
+	message["Subject"] = "Montealegre Secret Santa!"
 	#
 	message.attach(MIMEText(text, "plain"))
 	#
